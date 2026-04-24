@@ -217,10 +217,9 @@ margin-top:20px;
 
 <script>
 setTimeout(()=>{
-intro.style.display="none";
-main.style.display="block";
+document.getElementById("intro").style.display="none";
+document.getElementById("main").style.display="block";
 },3000);
-
 function toggle(id){
 let el=document.getElementById(id);
 el.style.display= el.style.display==="block"?"none":"block";
