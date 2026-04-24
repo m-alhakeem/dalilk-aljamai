@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>دليل الجامعات</title>
+
+<style>
+body{
+margin:0;
+font-family:'Segoe UI';
+background:#e0f7ff;
+text-align:center;
+}
+
+/* افتتاحية */
+#intro{
+position:fixed;
+width:100%;
+height:100%;
+background:linear-gradient(135deg,#00c6ff,#0072ff);
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-size:26px;
+z-index:9999;
+}
+
+/* الهيدر */
+.header{
+background:#0288d1;
+color:white;
+padding:15px;
+}
+
+/* العنوان */
+.hero{
+padding:50px;
+background:#4fc3f7;
+color:white;
+}
+
+/* مستويات الألوان */
+.level1{background:#0288d1;color:white;}
+.level2{background:#4fc3f7;}
+.level3{background:#b3e5fc;}
+
+.menu{
+margin:10px auto;
+padding:12px;
+width:260px;
+border-radius:10px;
+cursor:pointer;
+}
+
+/* التفاصيل */
+.box{
+display:none;
+margin:10px auto;
+padding:15px;
+width:260px;
+border-radius:10px;
+background:white;
+}
+
+/* الأزرار */
+.btn{
+background:#0288d1;
+color:white;
+padding:10px;
+margin:5px;
+border-radius:10px;
+cursor:pointer;
+display:inline-block;
+}
+
+/* الفوتر */
+.footer{
+background:#01579b;
+color:white;
+padding:20px;
+margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- افتتاحية -->
+<div id="intro">
+<h2>👋 مرحباً بك عزيزي الطالب/ة</h2>
+<p>تم التطوير بواسطة م/ميرا عبدالحكيم</p>
+</div>
+
+<div id="main" style="display:none;">
+
+<div class="header">
+م/ميرا عبدالحكيم
+</div>
+
+<div class="hero">
+<h1>دليلك الجامعي بين يديك</h1>
+<p>مستقبلك يبدأ من اختيارك</p>
+</div>
+
+<!-- الجامعة الحكومية -->
+<div class="menu level1" onclick="toggle('gov')">
+🏫 الجامعة الحكومية
+</div>
+
+<div id="gov" class="box">
+
+<div class="menu level2" onclick="toggle('sanaa')">
+جامعة صنعاء
+</div>
+
+<div id="sanaa" class="box">
+
+<div class="menu level3" onclick="toggle('eng')">كلية الهندسة</div>
+<div id="eng" class="box">
+هندسة معمارية — المعدل: عالي<br>
+هندسة مدنية — المعدل: متوسط
+</div>
+
+<div class="menu level3" onclick="toggle('med')">كلية الطب</div>
+<div id="med" class="box">
+طب بشري — المعدل: مرتفع جداً
+</div>
+
+<div class="menu level3" onclick="toggle('bus')">كلية التجارة</div>
+<div id="bus" class="box">
+محاسبة — المعدل: متوسط
+</div>
+
+<div class="menu level3" onclick="toggle('media')">كلية الإعلام</div>
+<div id="media" class="box">
+إعلام — المعدل: متوسط
+</div>
+
+</div>
+</div>
+
+<!-- الجامعات الخاصة -->
+<div class="menu level1" onclick="toggle('private')">
+🏫 الجامعات الخاصة
+</div>
+
+<div id="private" class="box">
+<div class="menu level2">جامعة سبأ</div>
+<div class="menu level2">الجامعة الإماراتية</div>
+<div class="menu level2">جامعة الرازي</div>
+<div class="menu level2">جامعة الجيل الجديد</div>
+<div class="menu level2">جامعة العلوم والتكنولوجيا</div>
+<div class="menu level2">جامعة العلوم الحديثة</div>
+</div>
+
+<!-- الكليات -->
+<div class="menu level1" onclick="toggle('colleges')">
+🎓 الكليات
+</div>
+
+<div id="colleges" class="box">
+<div class="menu level2">كلية الاتحاد</div>
+<div class="menu level2">كلية الجزيرة</div>
+</div>
+
+<!-- لمسة تعليمية -->
+<div class="btn" onclick="toggle('about')">
+✨ لمسة تعليمية
+</div>
+
+<div id="about" class="box">
+<p>
+مرحباً بك في موقعي،  
+أنا م/ميرا عبدالحكيم، أنشأت هذا الموقع بعد تجربة شخصية مررت بها بعد التخرج من الثانوية.
+
+كنت أبحث عن تخصصي ولم أجد مكان يجمع المعلومات بشكل واضح، فقررت إنشاء هذا الموقع ليكون دليلاً بسيطاً يساعد الطلاب والطالبات على اختيار مستقبلهم بسهولة.
+
+هدفي أن تجد كل ما تحتاجه هنا في مكان واحد، وتبدأ رحلتك بثقة ووعي.
+</p>
+</div>
+
+<!-- الأزرار -->
+<div>
+<a class="btn" href="mailto:youremail@M.alhakeem026@gmail.com?subject=استفسار من الموقع&body=الاسم:%0Aالمعدل:%0Aالسؤال:">
+📩 استفسار
+</a><span class="btn" onclick="toggle('spec')">🎯 اختيار التخصص</span>
+<span class="btn" onclick="toggle('tip')">💡 نصيحة</span>
+</div>
+
+<div id="ask" class="box">
+<input placeholder="اسمك"><br>
+<input placeholder="معدلك"><br>
+<textarea placeholder="استفسارك"></textarea>
+</div>
+
+<div id="spec" class="box">
+تحب الرياضيات → محاسبة<br>
+تحب الحاسوب → IT<br>
+تحب الأحياء → طب
+</div>
+
+<div id="tip" class="box">
+✔ حاسوب<br>
+✔ سكرتارية<br>
+✔ لغة إنجليزية
+</div>
+
+<div class="footer">
+<p>© 2026 جميع الحقوق محفوظة</p>
+<p>تم التطوير بواسطة م/ميرا عبدالحكيم</p>
+</div>
+
+</div>
+
+<script>
+setTimeout(()=>{
+intro.style.display="none";
+main.style.display="block";
+},3000);
+
+function toggle(id){
+let el=document.getElementById(id);
+el.style.display= el.style.display==="block"?"none":"block";
+}
+</script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/69ea9356d7e7331c423b0154/1jmu4v2k6';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+</body>
+</html>
